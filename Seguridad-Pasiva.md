@@ -4,9 +4,54 @@
 Actividad 1.
 Búsqueda de información con el fin de elaborar un diccionario de herramientas mencionadas en este tema, y de aquellos que resulten de la búsqueda de información, en el que se describan los siguientes elementos: descripción, http de descarga y http de tutorial/manual de uso, http de ejemplo de aplicación/uso, otros aspectos.
 
+* Backup4all
+* Cobian Backup
+* Dump, Restore, tar, cpio, dd
+* Amanda
+* Afbackup
+* Burt
+* BRU
+* Arkeia
+* Mondo
+* rsync
+* Duplicity
+* AWS backup
+* Crond
+* Recuva
+* TestDisk
+* Foremost
+* PhotoRec
+* Scalper
+* Symantec Ghost
+* Acronis True Image
+* Clonezilla
+* Paragon Partition Manager
+* Drive Imagen
+* Openfile
+
 Actividad 2.
 Analiza y describe los sistemas biométricos que actualmente se están utilizando, así como los estudios de implantación de nuevas tecnologías respecto a este campo.
 
+### Sistemas biométricos
+* **Huella dactilar:**
+    Reconoce las líneas en las yemas de los dedos, únicas en cada individuo. Funcionan acercando la yema del dedo al escáner.
+
+* **Facial:**
+    Reconoce los rasgos faciales de cada persona. Se escanea la cara de la persona y hace una comprobación de acceso.
+
+* **Vocal**:
+    Encuentra rasgos melódicos en el tono de voz de cada persona. Escanea la voz de la persona y lo compara con los tonos y registros melódicos que 
+    posee.
+
+* **Iris y retina:**
+    Reconoce el color del iris y la retina, únicos en cada individuo. Funciona acercando el ojo al escáner.
+
+* **Reconocimiento de mano:**
+    Es más complejo que el escáner de huella dactilar, reconoce líneas y rasgos únicos de la mano de alguien. Funciona acercando la mano al escáner.
+
+### Implantaciones de seguridad biométrica
+* **Seguridad biométrica en aeropuerto:**
+    La red de aeropuertos Aena ha estado implementando 
 Actividad 3.
 Analiza el asistente/herramienta de copias de seguridad con el programador de tareas, restauración de las copias de seguridad, puntos de restauración, disco de reparación y reinicio del sistema en reparación/restauración en un entorno Windows 10 o Windows server. Realiza el ejemplo pertinente que muestre la utilización de herramienta.
 
