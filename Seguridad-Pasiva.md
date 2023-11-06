@@ -82,6 +82,42 @@ Configura y automatiza la copia de seguridad en un entorno linux de una estructu
 Actividad 14.
 Explica y ejercita las opciones más importantes de la herramienta de clonación Clonezilla. Considera que la clonación se realiza en el mismo equipo. Realiza la restauración con el fin de comprobar el proceso realizado. http://www.youtube.com/watch?v=Cf9nrnP4o_w
 
+
+* Voy a probar la herramienta en windows. Para ello la descargamos desde la página oficial (https://clonezilla.org/downloads/download.php?branch=stable), y montamos la ISO en la máquina virtual que vayamos a utilizar, en este caso una de windows 10 que ya tenía preparada. Durante el inicio de la máquina, seleccionamos como opción de booteo la que nos permita iniciar el clonezilla, y nos aparecerá una pantalla en la que elegiremos qué versión de clonezilla live usaremos: 
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/wiki6.png)
+
+Una vez hayamos seleccionado eso simplemente le damos a la opción de entrar en clonezilla:
+
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/wiki7.png)
+
+y puesto que vamos a clonar la partición de un disco a otro, le damos a la opción `device-device`
+
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/wiki8.png)
+
+Ahora nos aparece un selector en el cual simplemente le vamos a dar a la opción "beginner", nos aparecerá un selector con las siguientes opciones: 
+
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/wiki9.png)
+
+como previamente le he añadido un disco duro virtual extra, elegimos la opción de clonar de un disco a otro y nos aparece una pantalla en la que tenemos que elegir cuál es el disco que queremos clonar, simplemente seleccionamos el de 50 gigas porque sé que ese es el principal.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/wiki10.png)
+
+En las siguientes pantallas lo vamos a dejar todo en predeterminado. 
+
+Ahora sólo  queda comprobar si la clonación se ha hecho correctamente intentando iniciar el sistema desde el segundo disco, para ver si en efecto, se ha copiado correctamente.
+
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/wiki11.png)
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/wiki12.png)
+
+Y en efecto, al iniciar con el segundo disco vemos que se ha clonado correctamente.
+  
+
 Actividad 15.
 Explica y ejercita las opciones más importantes de la herramienta de clonación Paragon Partition Manager. Considera que la clonación se
 realiza en el mismo equipo o en otro equipo. Realiza la restauración con el fin de comprobar el proceso realizado.
@@ -104,3 +140,4 @@ Instalación y puesta en marcha de un sistema de almacenamiento compartido NAS. 
 
 Práctica 22:
 Instalación y puesta en marcha de un sistema de almacenamiento compartido SAN. Utilizar Openfiler.
+
