@@ -141,21 +141,6 @@ Explica y ejercita las opciones más importantes de la herramienta de clonación
 
 * Y en efecto, al iniciar con el segundo disco vemos que se ha clonado correctamente.
   
-
-Actividad 15.
-Explica y ejercita las opciones más importantes de la herramienta de clonación Paragon Partition Manager. Considera que la clonación se
-realiza en el mismo equipo o en otro equipo. Realiza la restauración con el fin de comprobar el proceso realizado.
-
-Actividad 16.
-Explica y ejercita las opciones más importantes de la herramienta de clonación Symantec Ghost. Considera que la clonación se realiza en otro
-equipo o en otro equipo. Realiza la restauración con el fin de comprobar el proceso realizado.
-
-Actividad 17.
-Explica y herramienta de ejercita las opciones más importantes de la clonación Drive Imagen. Considera que la clonación se realiza en el mismo equipo o en otro equipo. Realiza la restauración con el fin de comprobar el proceso realizado.
-
-Actividad 18.
-Explica y ejercita las opciones más importantes de la herramienta de clonación Acronis True Image. Considera que la clonación se realiza en el mismo equipo o en otro equipo. Realiza la restauración con el fin de comprobar el proceso realizado.
-
 Actividad 20.
 Realiza la instalación de un Ubuntu con RAID X
 
