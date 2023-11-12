@@ -147,6 +147,10 @@ Realiza la instalación de un Ubuntu con RAID X
 Práctica 21.
 Instalación y puesta en marcha de un sistema de almacenamiento compartido NAS. Utilizar Openfiler.
 
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler1.png)
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler2.png)
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler3.png)
+
 
 Práctica 22:
 Instalación y puesta en marcha de un sistema de almacenamiento compartido SAN. Utilizar Openfiler.
