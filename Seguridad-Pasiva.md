@@ -59,6 +59,23 @@ Analiza el asistente/herramienta de copias de seguridad con el programador de ta
 Actividad 5.
 Analiza, configura y prueba la herramienta de copia de seguridad Backup4all.
 
+* Cuando nos instalamos la herramienta desde la página principal nos mostrara una ventana que nos preguntará si queremos iniciar la prueba gratuita.
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup4all_1.PNG)
+
+* Después de esto podremos selecionar una de las 3 versiones que tiene la herramienta. Tan solo debemos pinchar en 'Start trial' y cerrar la ventana para activar nuestra versión.
+
+* Cuando entremos de nuevo nos aparecerá una ventana en blanco y una barra de herramientas. En ella debemos pulsar en New, lo que nos abrirá otra ventana donde podremos elegir la ubicación donde guardaremos nuestra copia de seguridad, más adelante en esa ventana deberemos elegir que carpetas queremos guardar, pero no se pueden guardar ni la ubicación de nuestro backup ni el directorio de inicio del sistema.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup4all_2.png)
+
+* Las siguientes pestañas son para elegir los tipos de archivos que queremos incluir, el tipo de backup que haremos, si queremos programar un backup periódico y el nombre y descripción de la plantilla de backup que acabamos de configurar.
+
+* Ya nos debe aparecer la plantilla de backup en nuestra ventana de backup4all, en ella podremos ver 3 opciones: Backup, Test y Restore.
+Si pulsamos clik derecho nos aparecerán todas las opciones de la barra de herramientas entre las que podremos cambiar el tipo de backup y programar un backup periódico. (Dentro de propiedades podremos ver esto más claramente.
+
+* Si en algún momento tenemos hecho algún backup para restaurarlo deberemos pulsar en la opción restore de la plantilla que tenga la copia de seguridad. Esto mostrará una ventana donde deberemos selecionar la carpeta donde se restaurarán los archivos y los archivos que queremos restaurar.
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup4all_3.png)
+
 Actividad 6.
 Configura y automatiza la copia de seguridad en un entorno linux de una estructura de directorios. Utiliza para ello el comando tar y el servicio crond – consideramos que la copia se realiza en el mismo equipo.
 
