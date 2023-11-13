@@ -183,10 +183,38 @@ Realiza la instalación de un Ubuntu con RAID X
 Práctica 21.
 Instalación y puesta en marcha de un sistema de almacenamiento compartido NAS. Utilizar Openfiler.
 
+* He hecho la instalación en vmware porque virtualbox me daba problemas a la hora de la instalación, pero a efectos de la práctica es lo mismo. Una vez que conseguimos que la openfiler se instale correctamente, consultamos la dirección ip y puerto que tenemos que introducir y accedemos a la herramienta web, a la cual he accedido desde mozilla firefox tras bajarle el tls min a 1.
 ![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler1.png)
+
+* Una vez dentro, vamos a la carpeta de servicios y en este caso yo he activado el servicio NFS.
 ![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler2.png)
+
+* En la pestaña de system, apartado network, ponemos la dirección y máscara de las máquinas que vamos a permitir que se conecten.
 ![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler3.png)
 
+* Nos vamos a volumes y en el apartado de "volume groups" creamos un nuevo grupo, en este caso yo lo he llamado almacenamiento.
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler4.png)
+
+* Sin movernos de volumes, nos vamos al apartado de "Add volume" y allí añadimos al grupo el almacenamiento que queramos, en este caso le he puesto todo el espacio pero podríamos poner sólo parte.
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler5.png)
+
+* Nos vamos a shares, y ahí podemos crear una carpeta que es la que finalmente vamos a compartir, yo le he puesto de nombre "ISO" porque una función posible de esta carpeta sería la de guardar isos de distintos proyectos que tuviéramos para tenerlas a mano.
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler6.png)
+
+* Al clicar en la carpeta ISO, he configurado el control de acceso para que sea público.
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler7.png)
+
+* Y abajo gestionamos los permisos que van a tener los usuarios que accedan a la carpeta "RO" para lectura, "RW" para lectura y escritura, etc.
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler8.png)
+
+* Dentro de windows me he metido en características del sistema y activado todo lo relacionado con nfs
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler9.png)
+
+Luego montamos el directorio utilizando `mount` y especificando el nombre del disco que se va a crear como punto de montado, en este caso "F:"
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler10.png)
+
+* Y aquí podemos ver que se crea el disco correctamente
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/nasopenfiler11.png)
 
 Práctica 22:
 Instalación y puesta en marcha de un sistema de almacenamiento compartido SAN. Utilizar Openfiler.
