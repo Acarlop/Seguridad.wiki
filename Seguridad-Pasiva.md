@@ -49,10 +49,6 @@ Analiza y describe los sistemas biométricos que actualmente se están utilizand
 * **Reconocimiento de mano:**
     Es más complejo que el escáner de huella dactilar, reconoce líneas y rasgos únicos de la mano de alguien. Funciona acercando la mano al escáner.
 
-### Implantaciones de seguridad biométrica
-* **Seguridad biométrica en aeropuerto:**
-    La red de aeropuertos Aena ha estado implementando.
-
 Actividad 3.
 Analiza el asistente/herramienta de copias de seguridad con el programador de tareas, restauración de las copias de seguridad, puntos de restauración, disco de reparación y reinicio del sistema en reparación/restauración en un entorno Windows 10 o Windows server. Realiza el ejemplo pertinente que muestre la utilización de herramienta.
 
