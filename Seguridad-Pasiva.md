@@ -56,11 +56,30 @@ Analiza y describe los sistemas biométricos que actualmente se están utilizand
 Actividad 3.
 Analiza el asistente/herramienta de copias de seguridad con el programador de tareas, restauración de las copias de seguridad, puntos de restauración, disco de reparación y reinicio del sistema en reparación/restauración en un entorno Windows 10 o Windows server. Realiza el ejemplo pertinente que muestre la utilización de herramienta.
 
+* Al iniciar el programador de tareas podemos ver una carpeta llamada "Biblioteca del programador de tareas", esta carpeta tiene dentro una carpeta llamada "Microsoft" y esta a su vez una de windows donde se almacenan dentro todas las tareas del sistema. Podemos crear una tarea pulsando en la opción "crear tarea" desde click derecho o desde el menú de acción.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_programador_tareas_1.png)
+
+* Si creamos una nueva tarea nos aparecerá una ventana con 6 pestañas, pero solo necesitaremos configurar 3 de ellas para que funcione.
+
+* En el apartado general deberemos añadir un nombre y si queremos un comentario que describa la tarea, desde aquí también debemos decir con que usuario se ejecutará la tarea, si lo hará con permisos elevados, si se tiene que iniciar sesión para ejecutarse y para que versión se configurará.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_programador_tareas_2.png)
+
+* En el apartado desencadenadores deberemos pulsar en 'Nuevo...' y desde la ventana que se nos abra deberemos indicar cuando será la 1ª ejecución y cada cuanto debe ejecutarse o que evento desencadenará la tarea. Hay muchas opciones de configuración para este apartado, la que elijas dependerá del motivo por el que quieras que se haga la copia de seguridad.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_programador_tareas_3.png)
+
+* En el apartado acciones podremos elegir que ejecutará la tarea cuando ocurra lo configurado en la pestaña anterior, en nuestro caso deberemos usar un script llamado robocopy.exe y le pasaremos como argumentos la carpeta de la cual queremos hacer la copia de seguridad y la carpeta donde se guardará dicha copia, separadas ambas rutas con un espacio
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_programador_tareas_4.png)
+
+* Las pestañas restantes son de configuraciones más avanzadas y un historial de las veces que se ha ejecutado dicha tarea.
+
 Actividad 5.
 Analiza, configura y prueba la herramienta de copia de seguridad Backup4all.
 
 * Cuando nos instalamos la herramienta desde la página principal nos mostrara una ventana que nos preguntará si queremos iniciar la prueba gratuita.
-![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup4all_1.PNG)
 
 * Después de esto podremos selecionar una de las 3 versiones que tiene la herramienta. Tan solo debemos pinchar en 'Start trial' y cerrar la ventana para activar nuestra versión.
 
