@@ -94,6 +94,20 @@ Si pulsamos clik derecho nos aparecerán todas las opciones de la barra de herra
 Actividad 6.
 Configura y automatiza la copia de seguridad en un entorno linux de una estructura de directorios. Utiliza para ello el comando tar y el servicio crond – consideramos que la copia se realiza en el mismo equipo.
 
+* Para configurar la copia de seguridad desde utilizando el servicio crond lo 1º que debemos hacer es verificar que el servicio está activo.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_cron3.png)
+
+* Para automatizar la copia de seguridad de una estructura de directorios podemos crear un script dentro de una de las carpetas cron. que se encuentran en el /etc, yo lo crearé en cron.daily, lo que significa que el script se ejecutará todos los días, y como no he modificado nada del directorio se ejecutará a las 00:01 de cada día.
+
+* El script que debemos crear contendrá un comando tar para comprimir los directorios que queremos respaldar y otro para extraelos en la carpeta donde almacenaremos nuestra copia de backup.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_cron2.png)
+
+* Para que este programa pueda ser ejecutado sin problema deberemos cambiarle los permisos para añadirle el de ejecución.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_cron1.png)
+
 Actividad 7.
 Configura y automatiza la copia de seguridad en un entorno linux de una estructura de directorios, considerando que la copia se realiza en otro equipo
 linux/windows (host remote).
