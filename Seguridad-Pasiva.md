@@ -49,6 +49,16 @@ Analiza y describe los sistemas biométricos que actualmente se están utilizand
 * **Reconocimiento de mano:**
     Es más complejo que el escáner de huella dactilar, reconoce líneas y rasgos únicos de la mano de alguien. Funciona acercando la mano al escáner.
 
+* **Reconocimiento de venas:**
+    Se escanea la palma con luz ultravioleta, la hemoglobina al absorber parte de esa radiación crea un patrón de líneas oscuras que dectecta el escaner.
+    Este reconocimiento se puede llevar a cabo sin contacto con el escaner
+
+**Nuevos estudios**
+
+* **Seguridad en varias capas:** consiste en utilizar varios reconocimientos biométricos para un mismo registro para aumentar la seguridad contra la falsificación por la IA, ya que en este 2023 se espera que las falsificaciones por esta tecnología aumente un 30% en comparación a 2021.
+
+* **Biometría del comportamiento:** esta medida biométrica busca características dinámicas, como el ritmo al hablar, la escritura, la forma de sujetar un teléfono o la forma de caminar, de manera que se puede determinar si el usuario del teléfono somo nosotros y como reaccionar ante una situación desconocida.
+
 Actividad 3.
 Analiza el asistente/herramienta de copias de seguridad con el programador de tareas, restauración de las copias de seguridad, puntos de restauración, disco de reparación y reinicio del sistema en reparación/restauración en un entorno Windows 10 o Windows server. Realiza el ejemplo pertinente que muestre la utilización de herramienta.
 
