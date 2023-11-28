@@ -99,6 +99,7 @@ Analiza, configura y prueba la herramienta de copia de seguridad Backup4all.
 Si pulsamos clik derecho nos aparecerán todas las opciones de la barra de herramientas entre las que podremos cambiar el tipo de backup y programar un backup periódico. (Dentro de propiedades podremos ver esto más claramente.
 
 * Si en algún momento tenemos hecho algún backup para restaurarlo deberemos pulsar en la opción restore de la plantilla que tenga la copia de seguridad. Esto mostrará una ventana donde deberemos selecionar la carpeta donde se restaurarán los archivos y los archivos que queremos restaurar.
+
 ![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup4all_3.png)
 
 Actividad 6.
@@ -122,8 +123,46 @@ Actividad 7.
 Configura y automatiza la copia de seguridad en un entorno linux de una estructura de directorios, considerando que la copia se realiza en otro equipo
 linux/windows (host remote).
 
+* En esta actividad he utilizado la herramienta rsync para crear un backup en otro equipo.
+
+  Primero he configurado el ssh generando una clave publica para mandarla al otro equipo y de esa manera poder entra sin necesidad de autentificarme con contraseña.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/key-gen_ssh_Ej7.png)
+
+  Después he cambiado el comando tar del ejercicio anterior por un comando de backup del rsync para que se ejecute automaticamente.
+
+![](https://github.com/Acarlop/Seguridad/blob/main/images/imageneswiki/backup_rsync_Ej7.png)
+
 Actividad 9.
-Analizar, implementa, configura en un entorno linux la herramienta rsync.
+Analizar, implementa y configura en un entorno linux la herramienta rsync.
+
+Ya hemos visto como utilizar rsync para configurar un backup en otro equipo, pero esta herramienta nos permite hacer mucho más, como:
+
+* Copiar o sincronizar una carpeta de origen a otra de destino
+
+      rsync origen/* destino/
+
+  Se puede utilizar junto con las opciones:
+
+-a (Copia el archivo con los permisos que tenga).
+
+-r (Copia los archivos de forma recursiva).
+
+-z (Comprime los archivos al copiarse).
+
+--dry-run (Genera una salida de lo que haría el programa sin ejecutarlo).
+
+-P (combina las opciones -parcial y -progreso lo que genera una barra de progreso para cada archivo)
+
+ * Con --delete borramos los archivos de la carpeta destino que no estén en la carpeta de origen 
+
+        rsync --delete  origen/ destino/
+
+* Incluir y excluir archivos individualmente.
+
+      rsync  --include=*.txt --exclude=*  origen/ destino/
+
+  También podemos excluir archivos por el tamaño de estos con la opción --max-size
 
 Actividad 10.
 Configura y automatiza la copia de seguridad en un entorno linux de una estructura de directorios. Utiliza para ello el comando dd y el servicio crond –
